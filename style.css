@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.login-box {
+    width: 350px;
+    padding: 30px;
+    border-radius: 12px;
+    border: 2px solid blueviolet;
+    background: rgba(20, 0, 30, 0.7);
+    box-shadow: 0 0 20px rgb(194, 129, 255);
+}
+
+/* Neon Glow Inputs */
+.form-control {
+    background: black;
+    border: 2px solid blueviolet !important;
+    color: white;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 12px rgb(178, 120, 232) !important;
+    border-color: blueviolet;
+}
+
+#Submit {
+    background: blueviolet;
+    border: none;
+}
+
+
+#Submit:active {
+    background: rgb(153, 86, 216);
+    border: 0.5px solid white;
+}
